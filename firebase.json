@@ -1,0 +1,32 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/",
+        "destination": "/app/home/home.html"
+      },
+      {
+        "source": "/home",
+        "destination": "/app/home/home.html"
+      },
+      {
+        "source": "/login",
+        "destination": "/app/login/login.html"
+      },
+      {
+        "source": "/register",
+        "destination": "/app/register/register.html"
+      },
+      {
+        "source": "/explore",
+        "destination": "/app/explore/explore.html"
+      }
+    ]
+  }
+}
